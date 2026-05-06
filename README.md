@@ -7,17 +7,17 @@ This repository contains the code for the Ravishankar et al. publication _Deline
 
 The Rho GTPases are a family of small GTPases that govern various cellular processes, including cell migration, through their sophisticated spatiotemporal patterning as visualized by FRET microscopy.
 
-<img src="microdomain/figsForREADME/MarstonSnapshot.jpg" width="60%">
+<img src="figsForREADME/MarstonSnapshot.jpg" width="60%">
 [1]
 
 
 This patterning is thought to be driven by the confluence of regulatory elements in a discrete region of the cell for a fixed period of time. We define these regions as microdomains.
 
-<img src="microdomain/figsForREADME/figure1_01.jpg" width="30%">
+<img src="figsForREADME/figure1_01.jpg" width="30%">
 
 Microdomains are not simply elevations in signaling activity, and tagging all the relevant regulatory elements that could contribute to a microdomain is impractical. Here we propose a method to identify microdomains by measuring and tracking local time-series coordination over multiple spatial and temporal scales. We convert our signaling intensity movie into a coordination movie from which we can isolate and track microdomains in space and time.
 
-<img src="microdomain/figsForREADME/figure1_02.jpg" width="60%">
+<img src="figsForREADME/figure1_02.jpg" width="60%">
 
 For a graphical overview of each step of the method, see Figure 2 in the corresponding paper. 
 
